@@ -1,0 +1,37 @@
+/* Spaziatura sotto la riga di schede */
+.blocco-tabella {
+    margin-top: 24px;
+}
+
+/* Tabella di confronto */
+.tabella-funzioni {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    color: #CBD5E1;
+    font-size: 15px;
+}
+
+.tabella-funzioni th,
+.tabella-funzioni td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid #334155;
+    line-height: 1.5;
+}
+
+.tabella-funzioni th {
+    background-color: #0F172A;
+    color: #FFFFFF;
+}
+
+.tabella-funzioni tr:last-child td {
+    border-bottom: none;
+}
+
+/* Adattamento su schermi piccoli */
+@media (max-width: 768px) {
+    .riga-schede {
+        flex-direction: column;
+    }
+}
