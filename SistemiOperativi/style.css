@@ -2,18 +2,24 @@
 /* impostazioni di base */
 body {
     margin: 0;
-    font-family: Arial, sans-serif;    
+    font-family: Arial, sans-serif;
+    background-color: #0F172A; 
+    color: #E2E8F0;
 }
- .header-barra {
+
+.header-barra {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    gap: 12px;
-    background-color: #1B2432;
-    padding: 14px 40px;
-    max-width: 65%;
-    border-radius: 999px; /* arrotonda gli angoli, 999 serve per creare la forma a pillola */
-    margin: 10px auto 0 ; /* auto centra la barra orizzontalmente */
+    gap: 300px;
+    background-color: #0F172A;
+    padding: 12px 32px;
+    width: 100%;
+    max-width: none;
+    border-radius: 0;
+    margin: 0;
+    border-bottom: 1px solid #1E293B;
+    box-sizing: border-box;
  }
  .titolo {
     color: #FFFFFF;
@@ -22,129 +28,134 @@ body {
     font-weight: bold;
  }
  .menu-barra a {
-    color: #E2E8F0;
+    color: #CBD5E1;
     text-decoration: none;
     font-size: 14px;
-    margin-left: 20px;
-    padding: 8px 16px;
-    border-radius: 999px; /* arrotonda gli angoli, 999 serve per creare la forma a pillola */
+    margin-left: 8px;
+    padding: 6px 12px;
+    border-radius: 6px; /* arrotonda gli angoli, 999 serve per creare la forma a pillola */
     transition: background-color 0.8s, color 0.8s; /* rende graduale il cambio di sfondo e colore */
     display: inline-block;
-    width: 95px;
+    width: auto;
     text-align: center;
  }
  .menu-barra a:hover {
-    background-color: rgba(255, 255, 255, 0.12);
+    background-color: rgba(255, 255, 255, 0.08);
     color: #FFFFFF;
  }
  .menu-barra a.attivo {
-    background-color: #001289;
+    background-color: #1D4ED8;
     color: #FFFFFF;
     font-weight: bold;
  }
 
 
- /* INDEX */
+
+/* INDEX */
 .contenitore {
-  max-width: 1100px;
-  margin: 24px auto 40px;
-  box-sizing: border-box; /* include padding e bordi nella larghezza totale */
+    max-width: 1100px;
+    margin: 24px auto 40px;
+    box-sizing: border-box; /* include padding e bordi nella larghezza totale */
 }
 
-.scheda, .riquadro-principale {
-  background-color: #FFFFFF;
-  border-radius: 16px;
-  padding: 28px 32px;
-  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08); /* ombra leggera */
+.scheda,
+.riquadro-principale {
+    background-color: #1E293B; 
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 28px 32px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.25); /* ombra leggera */
 }
 
 .riquadro-principale {
-  display: flex;
-  align-items: center;
-  gap: 36px;
-  margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    margin-bottom: 24px;
 }
 
 .testo-principale {
-  flex: 1;
+    flex: 1;
 }
 
 .testo-principale h1 {
-  color: #1B2432;
-  font-size: 30px;
-  margin-top: 0;
-  margin-bottom: 12px;
+    color: #FFFFFF;
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 12px;
 }
 
-.testo-principale p, .scheda p {
-  color: #475569;
-  line-height: 1.5; /* distanza tra le righe */
-  margin-top: 0;
+.testo-principale p,
+.scheda p {
+    color: #CBD5E1; 
+    line-height: 1.5; /* distanza tra le righe */
+    margin-top: 0;
 }
 
 .scheda p {
-  margin-bottom: 0;
+    margin-bottom: 0;
 }
 
 .scheda h2 {
-  color: #1B2432;
-  margin-top: 0;
-  margin-bottom: 12px;
+    color: #FFFFFF;
+    margin-top: 0;
+    margin-bottom: 12px;
 }
+
 h2 a {
-    color: #1B2432;
+    color: #FFFFFF;
     text-decoration: none;
 }
 
 .elenco {
-  color: #475569;
-  line-height: 1.7;
-  padding-left: 20px;
-  margin: 14px 0 20px;
+    color: #CBD5E1;
+    line-height: 1.7;
+    padding-left: 20px;
+    margin: 14px 0 20px;
 }
 
-.elenco li::marker { /* ::marker seleziona solo il pallino dell'elenco per colorarlo di blu */
-    color: #1B2432;
-;
+.elenco li::marker { /* ::marker seleziona solo il pallino dell'elenco */
+    color: #60A5FA;
 }
 
-/* inline-block resta in riga come il testo ma si comporta come una box*/
+/* inline-block resta in riga come il testo ma si comporta come una box */
 .pulsante {
-  display: inline-block;
-  background-color: #0015C0;
-  color: #FFFFFF;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 14px;
-  padding: 10px 22px;
-  border-radius: 999px;
-  transition: background-color 0.2s;
-  margin-top: 20px;
-  margin-bottom: 0px;
+    display: inline-block;
+    background-color: #0015C0;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 22px;
+    border-radius: 999px;
+    transition: background-color 0.2s;
+    margin-top: 20px;
+    margin-bottom: 0;
 }
 
 .pulsante:hover {
-  background-color: #1D4ED8;
+    background-color: #1E40AF; /* blu più scuro e coerente all'hover */
 }
 
 .immagine-principale {
-  flex: 1;
-  background-color: #EFF6FF;
-  border-radius: 12px;
-  padding: 24px;
-  text-align: center;
+    flex: 1;
+    background-color: #0F172A; 
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
 }
 
 .immagine-principale img {
-  max-width: 100%;
-  height: auto;
+    max-width: 100%;
+    height: auto;
 }
 
 .riga-schede {
-  display: flex;
-  gap: 24px;
+    display: flex;
+    gap: 24px;
 }
 
 .riga-schede .scheda {
-  flex: 1;
+    flex: 1;
 }
