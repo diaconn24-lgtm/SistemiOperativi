@@ -1,1 +1,43 @@
-
+/* impostazioni di base */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;    
+}
+ .header-barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background-color: #1B2432;
+    padding: 14px 40px;
+    max-width: 70%;
+    border-radius: 999px; /* arrotonda gli angoli, 999 serve per creare la forma a pillola */
+    margin: 10px auto 0 ; /* auto centra la barra orizzontalmente */
+ }
+ .titolo {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+ }
+ .menu-barra a {
+    color: #E2E8F0;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 20px;
+    padding: 8px 16px;
+    border-radius: 999px; /* arrotonda gli angoli, 999 serve per creare la forma a pillola */
+    transition: background-color 0.8s, color 0.8s; /* rende graduale il cambio di sfondo e colore */
+    display: inline-block;
+    width: 95px;
+    text-align: center;
+ }
+ .menu-barra a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+ }
+ .menu-barra a.attivo {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-weight: bold;
+ }
